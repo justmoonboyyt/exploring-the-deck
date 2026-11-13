@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://btei4ll1r41p2"]
+
+[ext_resource type="PackedScene" uid="uid://uubjiw4r7kj0" path="res://Scenes/enemySide.tscn" id="1_adsy2"]
+[ext_resource type="Script" uid="uid://dxjqbyebb7bpj" path="res://Scripts/pve.gd" id="1_wa4yx"]
+[ext_resource type="Texture2D" uid="uid://6lwfxo3tyou6" path="res://Assets/background.png" id="2_loerc"]
+[ext_resource type="PackedScene" uid="uid://o07wngrxqbhm" path="res://Scenes/playerSide.tscn" id="2_wa4yx"]
+[ext_resource type="FontFile" uid="uid://bn7m7wvcqd64v" path="res://Assets/determination.ttf" id="4_jjksg"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_wa4yx"]
+font = ExtResource("4_jjksg")
+font_size = 8
+
+[node name="pve" type="Node2D" unique_id=1461486224]
+script = ExtResource("1_wa4yx")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=424281822]
+texture_filter = 1
+position = Vector2(486, 192)
+texture = ExtResource("2_loerc")
+
+[node name="EnemySide" parent="." unique_id=209599063 instance=ExtResource("1_adsy2")]
+position = Vector2(595, 251)
+
+[node name="playerSide" parent="." unique_id=1369704414 instance=ExtResource("2_wa4yx")]
+position = Vector2(385, 250)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1086212381]
+position = Vector2(486, 192.00002)
+scale = Vector2(1.495, 1.495)
+zoom = Vector2(2.5, 2.5)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=186175500]
+follow_viewport_enabled = true
+
+[node name="strengthLabel" type="Label" parent="CanvasLayer" unique_id=1695344873]
+texture_filter = 3
+anchors_preset = -1
+offset_left = 295.0
+offset_top = 87.0
+offset_right = 352.0
+offset_bottom = 110.0
+label_settings = SubResource("LabelSettings_wa4yx")
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1291485346]
+offset_left = 302.0
+offset_top = 89.0
+offset_right = 310.0
+offset_bottom = 97.0
+theme_override_fonts/font = ExtResource("4_jjksg")
+text = "switch scene"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

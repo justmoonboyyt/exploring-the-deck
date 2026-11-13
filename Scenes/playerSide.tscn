@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://o07wngrxqbhm"]
+
+[ext_resource type="Texture2D" uid="uid://bloayocycg68s" path="res://Assets/player_side.png" id="1_jjd6u"]
+[ext_resource type="Script" uid="uid://bxxgpkvuslghg" path="res://Scripts/player_side.gd" id="1_up4an"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_loerc"]
+bg_color = Color(0.88671875, 0.055419922, 0.055419922, 1)
+
+[node name="playerSide" type="Node2D" unique_id=1369704414]
+script = ExtResource("1_up4an")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=667704993]
+texture_filter = 1
+texture = ExtResource("1_jjd6u")
+
+[node name="playerHealthBar" type="ProgressBar" parent="." unique_id=472585560]
+offset_left = -50.0
+offset_top = -54.0
+offset_right = 50.0
+offset_bottom = -38.0
+theme_override_styles/fill = SubResource("StyleBoxFlat_loerc")
+show_percentage = false

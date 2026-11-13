@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://btjfqkplhciaj"]
+
+[ext_resource type="Script" uid="uid://caujndxn0cr7t" path="res://Scripts/main.gd" id="1_jjgbg"]
+
+[node name="main" type="Node2D" unique_id=220194117]
+script = ExtResource("1_jjgbg")
+
+[node name="levelHolder" type="Node2D" parent="." unique_id=722899967]

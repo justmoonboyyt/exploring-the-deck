@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bocuejccsnho4"]
+
+[ext_resource type="Script" uid="uid://bppyr4eho3lto" path="res://Scripts/stealthHud.gd" id="1_82px4"]
+[ext_resource type="FontFile" uid="uid://bn7m7wvcqd64v" path="res://Assets/determination.ttf" id="2_ex4nw"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jhgdp"]
+font = ExtResource("2_ex4nw")
+
+[node name="stealthHUD" type="CanvasLayer" unique_id=1133026790]
+script = ExtResource("1_82px4")
+
+[node name="Stealth" type="Label" parent="." unique_id=1302374865]
+offset_right = 130.0
+offset_bottom = 29.0
+text = "Stealth: 0"
+label_settings = SubResource("LabelSettings_jhgdp")

@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://ctno6f20yonws"]
+
+[ext_resource type="Script" uid="uid://cndnbcgpitc64" path="res://Scripts/enemy.gd" id="1_1f0kj"]
+[ext_resource type="Texture2D" uid="uid://cjwa3ldyyvo4h" path="res://Assets/enemy.png" id="1_hghv2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0nhvh"]
+size = Vector2(16, 16)
+
+[node name="enemyBody2D" type="CharacterBody2D" unique_id=446601859 node_paths=PackedStringArray("visualPathLine", "combatRange") groups=["enemies"]]
+script = ExtResource("1_1f0kj")
+visualPathLine = NodePath("Line2D")
+combatRange = NodePath("combatRange")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1482201949]
+texture_filter = 1
+texture = ExtResource("1_hghv2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1685280698]
+shape = SubResource("RectangleShape2D_0nhvh")
+
+[node name="combatRange" type="Area2D" parent="." unique_id=2062259963]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="combatRange" unique_id=1633761699]
+polygon = PackedVector2Array(-48, -16, -48, 16, -16, 16, -16, 48, 16, 48, 16, 16, 48, 16, 48, -16, 16, -16, 16, -48, -16, -48, -16, -16)
+
+[node name="Line2D" type="Line2D" parent="." unique_id=928425787]
+width = 2.0
+default_color = Color(0, 0.1796875, 1, 1)
+
+[node name="up" type="RayCast2D" parent="." unique_id=1296553123]
+position = Vector2(0, -16)
+target_position = Vector2(0, -16)
+hit_from_inside = true
+
+[node name="down" type="RayCast2D" parent="." unique_id=33853389]
+position = Vector2(0, 16)
+target_position = Vector2(0, 16)
+hit_from_inside = true
+
+[node name="left" type="RayCast2D" parent="." unique_id=1405174530]
+position = Vector2(-16, 0)
+target_position = Vector2(-16, 0)
+hit_from_inside = true
+
+[node name="right" type="RayCast2D" parent="." unique_id=953620553]
+position = Vector2(16, 0)
+target_position = Vector2(16, 0)
+hit_from_inside = true

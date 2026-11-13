@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://qt2kf58xf5of"]
+
+[ext_resource type="FontFile" uid="uid://bn7m7wvcqd64v" path="res://Assets/determination.ttf" id="1_28flt"]
+[ext_resource type="Script" uid="uid://dh884o7tkgtn" path="res://Scripts/mainMenu.gd" id="1_48xlc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0nhvh"]
+font = ExtResource("1_28flt")
+font_size = 32
+
+[node name="mainMenu" type="Node2D" unique_id=668111255]
+script = ExtResource("1_48xlc")
+
+[node name="Label" type="Label" parent="." unique_id=291585525]
+offset_left = 297.0
+offset_top = 100.0
+offset_right = 612.0
+offset_bottom = 142.66667
+text = "Exploring the Deck"
+label_settings = SubResource("LabelSettings_0nhvh")
+
+[node name="startButton" type="Button" parent="." unique_id=29113198 groups=["beginButton"]]
+offset_left = 424.0
+offset_top = 185.0
+offset_right = 476.0
+offset_bottom = 216.0
+theme_override_fonts/font = ExtResource("1_28flt")
+text = "Begin"
+
+[connection signal="pressed" from="startButton" to="." method="_on_button_pressed"]

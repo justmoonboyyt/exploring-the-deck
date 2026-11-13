@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ctno6f20yonws"]
+
+[ext_resource type="Script" uid="uid://cndnbcgpitc64" path="res://Scripts/enemy.gd" id="1_1f0kj"]
+[ext_resource type="Texture2D" uid="uid://cjwa3ldyyvo4h" path="res://Assets/enemy.png" id="1_hghv2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0nhvh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78b07"]
+size = Vector2(32, 32)
+
+[node name="enemyBody2D" type="CharacterBody2D" unique_id=446601859]
+script = ExtResource("1_1f0kj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1482201949]
+texture_filter = 1
+texture = ExtResource("1_hghv2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1685280698]
+shape = SubResource("RectangleShape2D_0nhvh")
+
+[node name="combatRange" type="Area2D" parent="." unique_id=2062259963]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="combatRange" unique_id=1368428496]
+scale = Vector2(3, 3)
+shape = SubResource("RectangleShape2D_78b07")
+debug_color = Color(0.99999994, 0.1943762, 0.14415282, 0.41960785)

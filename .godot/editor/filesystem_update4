@@ -1,0 +1,5 @@
+res://Scenes/main.tscn
+res://Scripts/main.gd
+res://Scripts/player.gd
+res://Scripts/stealthHandling.gd
+res://Scenes/pve.tscn

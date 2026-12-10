@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://brrlifw7403jf"]
+
+[ext_resource type="Script" uid="uid://2tajjd65x25k" path="res://Scripts/cardData.gd" id="1_x8gfb"]
+
+[resource]
+script = ExtResource("1_x8gfb")
+cardName = "Distract"
+target = "tile"
+amount = 3
+effectId = "distract"
+metadata/_custom_type_script = "uid://2tajjd65x25k"

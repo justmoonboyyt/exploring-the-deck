@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c0i6lwyjnc0mg"]
+
+[ext_resource type="Script" uid="uid://dijhkxj0wt4p6" path="res://Scripts/hand_ui.gd" id="1_4clxj"]
+
+[node name="HBoxContainer" type="HBoxContainer" unique_id=1490228007]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_4clxj")

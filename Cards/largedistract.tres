@@ -4,8 +4,9 @@
 
 [resource]
 script = ExtResource("1_8w02p")
-cardName = "Distract"
+cardName = "Large Distract"
+rarity = 1
 target = "tile"
-amount = 3
-effectId = "distract"
+amount = 6
+effectId = "largedistract"
 metadata/_custom_type_script = "uid://2tajjd65x25k"
